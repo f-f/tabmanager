@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Manager",
+  "version": "0.1",
+  "description": "Expose Firefox tabs to CLI via native messaging",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tabmanager@fabrizio",
+      "strict_min_version": "109.0"
+    }
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "permissions": [
+    "tabs",
+    "nativeMessaging",
+    "tabGroups"
+  ],
+  "action": {
+    "default_title": "Tab Manager"
+  }
+}

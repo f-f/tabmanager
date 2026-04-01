@@ -1,0 +1,7 @@
+{
+  "name": "tab_manager",
+  "description": "Firefox Tab Manager native messaging host",
+  "path": "__NATIVE_HOST_PATH__",
+  "type": "stdio",
+  "allowed_extensions": ["tabmanager@fabrizio"]
+}
